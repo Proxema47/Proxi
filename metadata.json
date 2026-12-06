@@ -1,0 +1,6 @@
+{
+  "name": "CrowdClock",
+  "description": "Know when to go, not just how long the line is. A school canteen timing helper powered by one-tap wait reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
